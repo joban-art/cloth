@@ -1,0 +1,6 @@
+{
+  "name": "Puddle — Loud Rainwear for Quiet People",
+  "description": "A tactile, scroll-driven 3D rainwear storefront for Puddle Drop 07: eight limited pieces, 300 of each, no restocks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
